@@ -1,0 +1,6 @@
+{
+  "name": "Explota Globitos",
+  "description": "Juego táctil accesible para adultos mayores que enseña a tocar, repetir toques y mantener presionado con globos 3D, partículas y sonido sin conexión.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

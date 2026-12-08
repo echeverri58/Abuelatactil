@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Explota Globitos</string>
+    <string name="game_title">EXPLOTA GLOBITOS</string>
+    <string name="welcome_subtitle">Aprende a usar la pantalla táctil a tu ritmo, con música suave y sin apuros</string>
+    <string name="welcome_banner_desc">Ilustración de globos coloridos flotando en el cielo</string>
+    <string name="garden_banner_desc">Ilustración de macetas con flores coloridas y una regadera azul</string>
+    <string name="market_banner_desc">Ilustración de una cesta de mercado con frutas, pan, leche y verduras</string>
+    <string name="choose_activity_heading">Elige una actividad para practicar:</string>
+    <string name="choose_level_heading">O elige el nivel de Explota Globitos:</string>
+
+    <string name="btn_start">COMENZAR</string>
+    <string name="btn_play">JUGAR</string>
+    <string name="btn_resume">CONTINUAR</string>
+    <string name="btn_pause">PAUSAR</string>
+    <string name="btn_restart">REINICIAR</string>
+    <string name="btn_next_level">SIGUIENTE NIVEL</string>
+    <string name="btn_play_again">JUGAR DE NUEVO</string>
+    <string name="btn_back_home">INICIO</string>
+    <string name="sound_on">Efectos: SÍ</string>
+    <string name="sound_off">Efectos: NO</string>
+    <string name="music_on">Música: SÍ</string>
+    <string name="music_off">Música: NO</string>
+
+    <string name="label_score">Puntos</string>
+    <string name="label_level">Nivel</string>
+    <string name="label_popped">Globos</string>
+    <string name="label_plants">Plantas</string>
+    <string name="label_basket">Cesta</string>
+    <string name="label_goal">Objetivo</string>
+
+    <string name="level_1_name">Nivel 1: Aprendizaje</string>
+    <string name="level_1_skill">Toque simple</string>
+    <string name="level_1_desc">Globos grandes y muy lentos. Toca cada uno una sola vez.</string>
+    <string name="level_1_instruction">Toca cada globo suavemente con un dedo para explotarlo.</string>
+
+    <string name="level_2_name">Nivel 2: Práctica</string>
+    <string name="level_2_skill">Varios toques</string>
+    <string name="level_2_desc">Globos medianos y grandes. Toca 2 o 3 veces cada globo.</string>
+    <string name="level_2_instruction">Toca varias veces cada globo hasta completar sus toques.</string>
+
+    <string name="level_3_name">Nivel 3: Habilidad</string>
+    <string name="level_3_skill">Mantener presionado</string>
+    <string name="level_3_desc">Globos de distintos tamaños. Apoya el dedo y mantén presionado.</string>
+    <string name="level_3_instruction">Apoya tu dedo sobre un globo y mantén presionado hasta que se llene el aro.</string>
+
+    <!-- Mi Jardín -->
+    <string name="garden_title">MI JARDÍN</string>
+    <string name="garden_card_skill">Regar plantas · Tocar y mantener</string>
+    <string name="garden_card_desc">Riega las flores sedientas tocando o manteniendo el dedo sobre cada maceta.</string>
+    <string name="garden_instruction">Toca o mantén presionado sobre cada planta que necesite agua hasta verla florecer.</string>
+    <string name="garden_plant_thirsty">¡Quiero agua!</string>
+    <string name="garden_plant_bloomed">¡Floreció!</string>
+    <string name="garden_complete_title">¡Jardín florecido!</string>
+    <string name="garden_complete_subtitle">Regaste todas las plantas con mucho cuidado.</string>
+
+    <!-- El Supermercado -->
+    <string name="market_title">EL SUPERMERCADO</string>
+    <string name="market_card_skill">Arrastrar y soltar en la cesta</string>
+    <string name="market_card_desc">Toma los productos del estante y arrástralos con tu dedo dentro de la cesta.</string>
+    <string name="market_instruction">Mantén el dedo sobre un producto pedido y arrástralo hasta la cesta.</string>
+    <string name="market_list_prefix">Lista de compras:</string>
+    <string name="market_basket_label">CESTA DE COMPRAS</string>
+    <string name="market_basket_drop_hint">¡Suelta aquí dentro!</string>
+    <string name="market_needed_badge">Llevar</string>
+    <string name="market_complete_title">¡Compra completada!</string>
+    <string name="market_complete_subtitle">Guardaste todos los productos en la cesta con mucha precisión.</string>
+
+    <string name="msg_paused_title">Juego en pausa</string>
+    <string name="msg_paused_desc">Tómate tu tiempo. Cuando quieras, presiona CONTINUAR.</string>
+
+    <string name="level_complete_title">¡Objetivo completado!</string>
+    <string name="level_complete_subtitle">Superaste este nivel con mucha destreza.</string>
+    <string name="victory_title">¡Felicitaciones!</string>
+    <string name="victory_subtitle">Completaste todos los niveles con gran habilidad.</string>
+    <string name="label_final_score">Puntuación total</string>
+    <string name="label_final_popped">Logros totales</string>
+    <string name="hold_badge">Mantén</string>
+</resources>
